@@ -1,46 +1,44 @@
-const navLinks = document.querySelectorAll('.nav-link');
-const tabContents = document.querySelectorAll('.tab-content');
+const ill = {
+  brand:`<svg viewBox="0 0 120 120" role="img" aria-label="Yoga mat product with a top-50 rank badge"><rect width="120" height="120" fill="#F3EEF8"/><rect x="14" y="58" width="62" height="22" rx="11" fill="#8E6BB8"/><circle cx="25" cy="69" r="11" fill="#A98BCF"/><circle cx="25" cy="69" r="5" fill="#7A5AA3"/><rect x="14" y="84" width="62" height="6" rx="3" fill="#D9CCE9"/><circle cx="88" cy="38" r="20" fill="#7A5C33"/><circle cx="88" cy="38" r="15" fill="none" stroke="#E8C66A" stroke-width="1.5"/><text x="88" y="35" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="7" font-weight="700" fill="#F3E3B8">TOP</text><text x="88" y="46" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">50</text><path d="M78 56l-4 14 6-3 4 5 2-12M98 56l4 14-6-3-4 5-2-12" fill="#7A5C33"/></svg>`,
+  netflix:`<svg viewBox="0 0 120 120" role="img" aria-label="Streaming screen with churn trend"><rect width="120" height="120" fill="#141414"/><rect x="18" y="32" width="84" height="52" rx="5" fill="#232323" stroke="#3a3a3a" stroke-width="2"/><path d="M53 47v22l18-11z" fill="#E50914"/><path d="M48 96h24M60 84v12" stroke="#3a3a3a" stroke-width="3" stroke-linecap="round"/><polyline points="70,12 80,18 88,15 100,24" fill="none" stroke="#E50914" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M95 25l6 0-1-6" fill="none" stroke="#E50914" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  card:`<svg viewBox="0 0 120 120" role="img" aria-label="Credit card with customer clusters"><rect width="120" height="120" fill="#EAF1FB"/><rect x="12" y="38" width="66" height="44" rx="6" fill="#3D6FB0"/><rect x="20" y="48" width="13" height="10" rx="2" fill="#E8C66A"/><rect x="20" y="68" width="38" height="4" rx="2" fill="#fff" opacity=".7"/><g fill="#E07A5F"><circle cx="90" cy="22" r="3.5"/><circle cx="98" cy="28" r="3.5"/><circle cx="88" cy="31" r="3.5"/><circle cx="97" cy="18" r="3.5"/></g><g fill="#2F8A7A"><circle cx="96" cy="62" r="3.5"/><circle cx="104" cy="68" r="3.5"/><circle cx="94" cy="72" r="3.5"/><circle cx="106" cy="58" r="3.5"/></g><g fill="#6A5AB8"><circle cx="70" cy="98" r="3.5"/><circle cx="80" cy="102" r="3.5"/><circle cx="74" cy="106" r="3.5"/><circle cx="84" cy="95" r="3.5"/></g></svg>`,
+  rfm:`<svg viewBox="0 0 120 120" role="img" aria-label="Shopping bag with RFM score bars"><rect width="120" height="120" fill="#EAF6EF"/><path d="M30 46v-6a11 11 0 0 1 22 0v6" fill="none" stroke="#2F8A7A" stroke-width="3.5"/><rect x="20" y="46" width="42" height="48" rx="5" fill="#2F8A7A"/><g fill="#3E9C6E"><rect x="72" y="52" width="9" height="42" rx="2"/><rect x="86" y="66" width="9" height="28" rx="2" opacity=".7"/><rect x="100" y="40" width="9" height="54" rx="2" opacity=".85"/></g><g fill="#2F5E48" font-family="Inter,system-ui,sans-serif" font-size="9" font-weight="700" text-anchor="middle"><text x="76.5" y="106">R</text><text x="90.5" y="106">F</text><text x="104.5" y="106">M</text></g></svg>`,
+  airline:`<svg viewBox="0 0 120 120" role="img" aria-label="Plane flying a route between two airports"><rect width="120" height="120" fill="#EAF3FA"/><path d="M18 90 Q58 10 102 66" fill="none" stroke="#3D6FB0" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/><circle cx="18" cy="90" r="5" fill="#1A3D66"/><circle cx="102" cy="66" r="5" fill="#1A3D66"/><g transform="translate(50 26) rotate(70) scale(1.5) translate(-12 -12)"><path fill="#1A3D66" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></g></svg>`,
+  amazon:`<svg viewBox="0 0 120 120" role="img" aria-label="Package data flowing into a database and dashboard"><rect width="120" height="120" fill="#FFF3E2"/><path d="M8 58l8-8h28l-8 8z" fill="#DDA46A"/><rect x="8" y="58" width="28" height="28" fill="#C98A4B"/><path d="M36 58l8-8v28l-8 8z" fill="#A96E36"/><path d="M18 58l8-8" stroke="#F3D7A8" stroke-width="3"/><path d="M48 68h8M53 64l4 4-4 4" fill="none" stroke="#7A5C33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="70" cy="56" rx="9" ry="3.5" fill="#7A5C33"/><path d="M61 56v22c0 2 4 3.5 9 3.5s9-1.5 9-3.5V56" fill="#9A7546"/><ellipse cx="70" cy="56" rx="9" ry="3.5" fill="#B89062"/><path d="M83 68h6M86 64l4 4-4 4" fill="none" stroke="#7A5C33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g fill="#C98A4B"><rect x="94" y="66" width="5" height="16" rx="1"/><rect x="101" y="56" width="5" height="26" rx="1"/><rect x="108" y="48" width="5" height="34" rx="1"/></g></svg>`
+};
 
-navLinks.forEach(link => {
-    link.addEventListener('click', (e) => {
-        e.preventDefault();
-        
-        navLinks.forEach(l => l.classList.remove('active'));
-        tabContents.forEach(t => t.classList.remove('active'));
-        
-        link.classList.add('active');
-        
-        const tabId = link.getAttribute('data-tab');
-        document.getElementById(tabId).classList.add('active');
-    });
+const projects=[
+  {cat:"ecom", wide:true, tag:"Amazon Seller Central · Amazon Ads · Shopify · GA4", t:"End-to-end Amazon brand management", m:[["Top 50","category rank, Amazon US"],["6-figure","monthly revenue"],["−51%","aged inventory"],["4","marketplaces"]], d:"I manage the DTC brand end to end. It ranks in the top 50 of its Amazon US category with 6-figure monthly revenue across four marketplaces.", steps:[
+    ["Market research & positioning","Reviewed competitor pricing, reviews and keywords; defined positioning for yoga practitioners and studios.",""],
+    ["Listings & conversion","Optimized titles, bullets and A+ content; A/B tested product detail pages and Shopify email campaigns.","+50% PDP conversion · +30% email CTR"],
+    ["Advertising","Structured Sponsored Products and Brands campaigns by brand, category and competitor terms; reviewed bids daily with Ads API data.","Top-50 category rank"],
+    ["Inventory & replenishment","Forecast sales velocity by SKU and marketplace; automated reorder points and replenishment workflows.","−51% aged inventory"],
+    ["Expansion & partnerships","Launched on Amazon Canada, Mexico and Japan; ran affiliates and B2B partnerships with universities and yoga studios.","4 marketplaces"]
+  ], ill:"brand", links:[]},
+  {cat:"ecom", wide:true, tag:"GCP · BigQuery · Python · Amazon Seller Central & Ads APIs", t:"Amazon analytics pipeline on Google Cloud", m:[["−80%","reporting time"],["4","marketplaces: US, CA, MX, JP"]], d:"Automated daily reporting for the Amazon brand I manage, replacing manual spreadsheet checks across four marketplaces.", pts:["Connected Seller Central and Advertising APIs to BigQuery with scheduled daily extraction per marketplace","Modelled sales, traffic, ads, stock and fee tables for consistent reporting","Added an AI layer that summarizes daily changes in ACOS, conversion and sell-through","Built dashboards that inform bid changes, reorder points and listing fixes"], ill:"amazon", links:[["Project slides","https://docs.google.com/presentation/d/1JmZuRCt-XlD6e1ZciJQ4Wxzz338kTpfq/edit?usp=sharing"]]},
+  {cat:"ai", tag:"GCP · Apps Script", t:"GenAI analysis of 10K product reviews", m:[["10K+","reviews"],["−80%","review & reporting time"]], d:"Automated review analysis and report generation for portable projectors, reducing manual work by 80%.", img:"images/web/social-listening-project.jpg", links:[["Slides","https://docs.google.com/presentation/d/12WkBpHeaMNO1Wdo7PHwedrKii9P0Arm_/edit"]]},
+  {cat:"ai", tag:"Peec AI", t:"Brand visibility in AI search", d:"Assessed a Taiwanese bank's ranking in AI-generated answers and proposed improvements.", img:"images/web/ai-search-project.jpg", links:[["Slides","https://docs.google.com/presentation/d/1y6w8kthSIYoR54lSKVwX_2b-X8OxzJO_/edit"]]},
+  {cat:"python", tag:"Python · Practice dataset", t:"Netflix customer churn analysis", ill:"netflix", m:[["75%","churn after 30+ days inactive"],["84%","churn under 5 watch hours"]], d:"Analysed 4,990 subscribers (50.4% churn) with EDA and hypothesis testing. Inactivity and low watch time are the strongest churn signals; Premium subscribers churn least.", links:[["GitHub","https://github.com/melody-peng/netflix-churn-rate-analysis"]]},
+  {cat:"python", tag:"Python · Scikit-learn · Practice dataset", t:"Credit card customer segmentation (K-Means)", ill:"card", m:[["26%","attrition in at-risk cluster"],["4%","in high-value cluster"]], d:"Segmented 10K+ card customers into 4 clusters. The disengaged cluster is the retention priority; high-utilization customers are a credit-limit upsell opportunity.", links:[["GitHub","https://github.com/melody-peng/bank-clients-clustering"]]},
+  {cat:"python", tag:"Python · Practice dataset", t:"RFM segmentation from CRM data", ill:"rfm", m:[["5","customer segments"]], d:"Scored customers on recency, frequency and spend. 'At Risk' customers buy often and spend a lot but haven't returned recently, making them the win-back priority.", links:[["GitHub","https://github.com/melody-peng/CRM-data-RFM-analysis"]]},
+  {cat:"sql", tag:"SQL (BigQuery) · Tableau · Practice dataset", t:"Airline route profitability analysis", ill:"airline", d:"Data quality checks in BigQuery and a Tableau dashboard. Long-haul routes outperform short-haul on margin, DXB–FRA, DXB–CDG and DXB–SIN are the most profitable, and revenue dips June–August.", links:[["GitHub","https://github.com/melody-peng/Airline-profitability-analysis"],["Tableau","https://public.tableau.com/app/profile/melody.lin5041/viz/Airlinerouteprofitabilityanalysis/Dashboard1"]]},
+  {cat:"research", tag:"Report · 2023", t:"Crypto-assets and Climate Change", d:"Joint report with the Central Bank of Hungary and CCRI on the environmental impact of crypto assets.", img:"images/web/crypto-report.jpg", pos:"50% 0%", links:[["PDF","https://drive.google.com/file/d/1vza5oeezZ0ohDKA_C9XQ0NTiMawknD1D/view"]]},
+  {cat:"research", tag:"Whitepaper · 2024", t:"Rearchitecting the Global Financial System", d:"Japan FinTech Festival whitepaper on payments, digital identity and financial inclusion.", img:"images/web/rearchitecting-report.jpg", pos:"50% 0%", links:[["PDF","https://drive.google.com/file/d/1O_N_DKc1exYk513jj4JZOR4gfI4Abcbf/view"]]},
+  {cat:"research", tag:"Whitepaper · 2024", t:"Building a FinTech Ecosystem in Japan", d:"Recommendations for Tokyo as a financial hub; led a team of two interns and one analyst.", img:"images/web/japan-fintech.jpg", pos:"50% 0%", links:[["PDF","https://drive.google.com/file/d/1JkTQ1WLFuTiODIYD51Mm89bheahNwsHv/view"]]}
+];
+const cats=[["all","All"],["ecom","E-commerce"],["ai","AI"],["python","Python"],["sql","SQL & BI"],["research","Research"]];
+const fEl=document.getElementById('filters'), gEl=document.getElementById('grid');
+function render(c){
+  [...fEl.children].forEach(b=>b.setAttribute('aria-pressed', b.dataset.c===c));
+  gEl.innerHTML=projects.filter(p=>c==='all'||p.cat===c).map(p=>`
+    <article class="card${p.wide?' wide':''}">
+      <div class="thumb">${p.ill?ill[p.ill]:`<img src="${p.img}" alt="" loading="lazy"${p.pos?` style="--pos:${p.pos}"`:''}>`}</div>
+      <div class="body"><p class="tag">${p.tag}</p><h3>${p.t}</h3>${p.m?`<div class="res">${p.m.map(([a,b])=>`<span><b>${a}</b>${b}</span>`).join('')}</div>`:''}<p>${p.d}</p>${p.steps?`<ol class="steps">${p.steps.map(([n,x,r])=>`<li><b>${n}</b><span>${x}</span>${r?`<em>${r}</em>`:'<em></em>'}</li>`).join('')}</ol>`:''}${p.pts?`<ul class="pts">${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}
+      ${p.links.length?`<div class="links">${p.links.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>`:''}</div>
+    </article>`).join('');
+}
+cats.forEach(([k,l])=>{
+  const b=document.createElement('button'); b.dataset.c=k; b.type='button'; b.textContent=l;
+  b.onclick=()=>render(k); fEl.appendChild(b);
 });
-
-// Project filtering
-const filterBtns = document.querySelectorAll('.filter-btn');
-const projectCards = document.querySelectorAll('#data-projects .project-card');
-
-filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        
-        const filter = btn.getAttribute('data-filter');
-        
-        projectCards.forEach(card => {
-            if (filter === 'all' || card.getAttribute('data-category') === filter) {
-                card.style.display = 'block';
-            } else {
-                card.style.display = 'none';
-            }
-        });
-    });
-});
-
-// Set default filter to Python on page load
-document.addEventListener('DOMContentLoaded', () => {
-    projectCards.forEach(card => {
-        if (card.getAttribute('data-category') !== 'python') {
-            card.style.display = 'none';
-        }
-    });
-});
+render('all');

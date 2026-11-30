@@ -4,11 +4,12 @@ A modern, responsive portfolio website showcasing data analytics projects and re
 
 ## Features
 
-- **Profile Section**: Professional introduction with links to LinkedIn and GitHub
-- **Data Projects**: Filterable project showcase (Python/SQL categories)
-- **Research Projects**: Academic and industry research publications
-- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
-- **Modern UI**: Clean, minimalist design with smooth animations
+- **Introduction**: Profile, location, certifications, education, contact links and résumé (PDF)
+- **Career timeline**: Entrepreneurial brand operator (2026), digital analytics consultant (2024), industry researcher (2022)
+- **Skills panel**: Grouped, color-coded skill tags (Analysis & BI, Cloud & data, Measurement, E-commerce, AI)
+- **Projects**: Filterable cards (E-commerce, AI, Python, SQL & BI, Research), each with results and links
+- **Experience**: Role history with key achievements
+- **Responsive design**: Works on desktop, tablet and mobile, in light and dark mode
 
 ## Technologies Used
 
@@ -21,9 +22,11 @@ A modern, responsive portfolio website showcasing data analytics projects and re
 
 ```
 portfolio-website/
-├── index.html          # Main HTML file
-├── style.css           # Styling
-├── script.js           # Tab navigation and filtering
+├── index.html          # Page structure
+├── style.css           # Styling (light + dark theme)
+├── script.js           # Project cards, filters and illustrations
+├── images/web/         # Optimized images used by the site
+├── files/              # Résumé PDF
 └── README.md           # This file
 ```
 
