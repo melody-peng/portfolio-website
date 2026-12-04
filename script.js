@@ -31,9 +31,9 @@ const fEl=document.getElementById('filters'), gEl=document.getElementById('grid'
 function render(c){
   [...fEl.children].forEach(b=>b.setAttribute('aria-pressed', b.dataset.c===c));
   gEl.innerHTML=projects.filter(p=>c==='all'||p.cat===c).map(p=>`
-    <article class="card${p.wide?' wide':''}">
-      <div class="thumb">${p.ill?ill[p.ill]:`<img src="${p.img}" alt="" loading="lazy"${p.pos?` style="--pos:${p.pos}"`:''}>`}</div>
-      <div class="body"><p class="tag">${p.tag}</p><h3>${p.t}</h3>${p.m?`<div class="res">${p.m.map(([a,b])=>`<span><b>${a}</b>${b}</span>`).join('')}</div>`:''}<p>${p.d}</p>${p.steps?`<ol class="steps">${p.steps.map(([n,x,r])=>`<li><b>${n}</b><span>${x}</span>${r?`<em>${r}</em>`:'<em></em>'}</li>`).join('')}</ol>`:''}${p.pts?`<ul class="pts">${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}
+    <article class="card">
+      <div class="thumb"${p.ill?` style="background:${(ill[p.ill].match(/<rect width="120" height="120" fill="([^"]+)"/)||[])[1]||''}"`:''}>${p.ill?ill[p.ill]:`<img src="${p.img}" alt="" loading="lazy"${p.pos?` style="--pos:${p.pos}"`:''}>`}</div>
+      <div class="body"><h3>${p.t}</h3><p class="tag">${p.tag}</p>${p.m?`<div class="res">${p.m.map(([a,b])=>`<span><b>${a}</b>${b}</span>`).join('')}</div>`:''}<p>${p.d}</p>${p.steps?`<details><summary>View details</summary><ol class="steps">${p.steps.map(([n,x,r])=>`<li><b>${n}</b><span>${x}</span>${r?`<em>${r}</em>`:'<em></em>'}</li>`).join('')}</ol></details>`:''}${p.pts?`<details><summary>View details</summary><ul class="pts">${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul></details>`:''}
       ${p.links.length?`<div class="links">${p.links.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>`:''}</div>
     </article>`).join('');
 }

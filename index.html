@@ -7,13 +7,13 @@
     <meta name="description" content="Melody Lin: data analyst with 4+ years across digital analytics consulting, industry research and e-commerce. Amazon brand operations, Google Cloud analytics pipelines, Python and SQL projects.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="name" href="#top">Melody's Portfolio</a>
+    <a class="name" href="#top"><span class="mono" aria-hidden="true">ML</span>Melody's Portfolio</a>
     <ul>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -22,22 +22,18 @@
 </header>
 
 <main id="top">
-  <div class="intro">
+  <section class="hero">
+    <div class="wrap">
+      <h1><em>Melody</em> <span class="circled">Lin<svg viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M150 14C120 2 52 4 22 22 2 34 6 62 40 74c42 14 118 10 146-10 18-13 8-38-24-48-30-9-70-8-96 0"/></svg></span></h1>
+      <p class="role">Data Analyst · E-commerce &amp; Marketing Analytics</p>
+      <p class="meta"><span class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Bay Area, CA</span><span class="open">Open to full-time analytics roles</span></p>
+    </div>
+  </section>
+
+  <section class="about">
     <div class="wrap">
       <div class="photo-col">
-        <img src="images/web/profile.jpg" alt="Melody Lin">
-        <div class="creds">
-          <h2>Certifications</h2>
-          <ul class="certs">
-            <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></i><b>Google Professional Data Engineer</b></li>
-            <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></i><b>Google Cloud Digital Leader</b></li>
-            <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></i><b>Google Analytics Certificate</b></li>
-          </ul>
-          <h2>Education</h2>
-          <ul class="certs">
-            <li><i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></i><b>MSc Urban Economics, University College London</b><span>2022</span></li>
-          </ul>
-        </div>
+        <figure class="portrait"><img src="images/web/profile.jpg" alt="Melody Lin"></figure>
         <p class="email"><span>Email</span>melody08804023@gmail.com</p>
         <div class="links">
           <a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a>
@@ -45,42 +41,55 @@
           <a href="files/Lin_Melody_Resume_2026.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
         </div>
       </div>
-      <div>
-        <h1>Melody Lin</h1>
-        <p class="role">Data Analyst · E-commerce &amp; Marketing Analytics</p>
-        <p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Bay Area, CA</p><span class="open">Open to full-time analytics roles</span>
+      <div class="about-text">
         <div class="bio">
           <p>I'm a data analyst with 4+ years of experience across digital analytics, research and e-commerce.</p>
           <p>What differentiates me as a candidate is my ability to approach business challenges from three perspectives: as a digital analytics consultant, an industry researcher, and an entrepreneurial brand operator.</p>
-          <ul class="persp">
-            <li><time>2026</time><b>Entrepreneurial brand operator</b>I manage a DTC brand's Amazon business end to end across the US, Canada, Mexico and Japan. The brand ranks in the top 50 of its category with 6-figure monthly revenue.</li>
-            <li><time>2024</time><b>Digital analytics consultant</b>I worked at Google's official partner in Asia, where I built data pipelines, dashboards and measurement setups for clients in banking, consumer tech and cybersecurity.</li>
-            <li><time>2022</time><b>Industry researcher</b>I worked in fintech research in London after graduating, co-developing programs, reports and whitepapers with central banks and financial institutions.</li>
-          </ul>
         </div>
+      <ul class="persp">
+        <li><time>2026</time><b>Entrepreneurial brand operator</b><span>I manage a DTC brand's Amazon business end to end across the US, Canada, Mexico and Japan. The brand ranks in the top 50 of its category with 6-figure monthly revenue.</span></li>
+        <li><time>2024</time><b>Digital analytics consultant</b><span>I worked at Google's official partner in Asia, where I built data pipelines, dashboards and measurement setups for clients in banking, consumer tech and cybersecurity.</span></li>
+        <li><time>2022</time><b>Industry researcher</b><span>I worked in fintech research in London after graduating, co-developing programs, reports and whitepapers with central banks and financial institutions.</span></li>
+      </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="creds-row">
+    <div class="wrap">
+      <div class="creds">
+        <h2>Certifications</h2>
+        <ul class="certs">
+          <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></i><b>Google Professional Data Engineer</b></li>
+          <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></i><b>Google Cloud Digital Leader</b></li>
+          <li><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></i><b>Google Analytics Certificate</b></li>
+        </ul>
+        <h2>Education</h2>
+        <ul class="certs">
+          <li><i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></i><b>MSc Urban Economics, University College London</b><span>2022</span></li>
+        </ul>
       </div>
       <aside class="side" id="skills" aria-label="Skills and certifications">
         <h2>Skills</h2>
         <div class="sk">
-          <div class="grp" style="--c:var(--c1)"><p class="gh"><i><svg viewBox="0 0 24 24"><path d="M5 20V11M11 20V5M17 20v-6M3 20h18"/></svg></i>Analysis &amp; BI</p>
+          <div class="grp"><p class="gh"><i><svg viewBox="0 0 24 24"><path d="M5 20V11M11 20V5M17 20v-6M3 20h18"/></svg></i>Analysis &amp; BI</p>
             <p class="tags"><span>SQL</span><span>Python</span><span>R</span><span>Tableau</span><span>Looker Studio</span><span>Power BI</span><span>Excel</span></p></div>
-          <div class="grp" style="--c:var(--c2)"><p class="gh"><i><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></i>Cloud &amp; data</p>
+          <div class="grp"><p class="gh"><i><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></i>Cloud &amp; data</p>
             <p class="tags"><span>BigQuery</span><span>BigQuery ML</span><span>Google Cloud Platform</span><span>Jupyter</span><span>Apps Script</span></p></div>
-          <div class="grp" style="--c:var(--c3)"><p class="gh"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></i>Measurement</p>
+          <div class="grp"><p class="gh"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></i>Measurement</p>
             <p class="tags"><span>GA4</span><span>Google Tag Manager</span><span>Adobe Analytics</span><span>A/B testing</span><span>MMM</span></p></div>
-          <div class="grp" style="--c:var(--c4)"><p class="gh"><i><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 8H6.3"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg></i>E-commerce</p>
+          <div class="grp"><p class="gh"><i><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 8H6.3"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg></i>E-commerce</p>
             <p class="tags"><span>Amazon (Seller Central, Amazon Ads)</span><span>Shopify</span><span>Google Merchant Center</span></p></div>
-          <div class="grp" style="--c:var(--c5)"><p class="gh"><i><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/></svg></i>AI</p>
+          <div class="grp"><p class="gh"><i><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/></svg></i>AI</p>
             <p class="tags"><span>Claude Code</span><span>Codex</span><span>n8n</span><span>Peec AI</span><span>AI search</span></p></div>
         </div>
       </aside>
     </div>
-  </div>
+  </section>
 
   <section id="projects">
     <div class="wrap">
-      <h2>Projects</h2>
-      <p class="sub">E-commerce work first, then AI workflows, technical samples on practice datasets, and published research.</p>
+      <h2 class="title">Projects</h2>
       <div class="filters" id="filters" aria-label="Filter projects"></div>
       <div class="grid" id="grid"></div>
     </div>
@@ -88,8 +97,7 @@
 
   <section id="experience">
     <div class="wrap">
-      <h2>Experience</h2>
-      <p class="sub">&nbsp;</p>
+      <h2 class="title">Experience</h2>
       <div class="xp">
         <article>
           <p class="when"><b>DTC Brand</b>03/2026 – Present<br>Bay Area, CA</p>
@@ -131,9 +139,8 @@
     </div>
   </section>
 
-
 </main>
-<footer><div class="wrap"><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+<footer><div class="wrap"><span class="mono" aria-hidden="true">ML</span><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
 
 <script src="script.js"></script>
 </body>
