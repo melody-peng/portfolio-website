@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Amazon analytics pipeline on Google Cloud | Melody Lin</title>
+    <meta name="description" content="An automated pipeline that moves Amazon Seller Central data into BigQuery and Looker Studio every day, replacing manual spreadsheet checks.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="../index.html"><span class="mono" aria-hidden="true">ML</span>Melody's Portfolio</a>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-intro">
+        <a class="back" href="../index.html#projects">← All projects</a>
+        <h1>Amazon analytics pipeline on Google Cloud</h1>
+        <p class="p-meta">E-commerce · 2026</p>
+        <p class="p-lead">An automated pipeline that moves Amazon Seller Central data into BigQuery and Looker Studio every day, replacing manual spreadsheet checks.</p>
+        <div class="btns"><a class="btn" href="https://docs.google.com/presentation/d/1JmZuRCt-XlD6e1ZciJQ4Wxzz338kTpfq/edit?usp=sharing" target="_blank" rel="noopener">View project slides</a></div>
+      </div>
+      <div class="p-visual"><img src="../images/projects/amazon-dashboards.jpg" alt="Four Looker Studio dashboard pages with figures blurred"></div>
+    </div>
+  </section>
+
+  <section class="p-stats" aria-label="Key results">
+    <div class="wrap"><p><b>−80%</b><span>reporting time</span></p><p><b>Daily</b><span>automated refresh</span></p><p><b>8</b><span>Dataform pipelines</span></p><p><b>~4 min</b><span>from upload to BigQuery</span></p></div>
+  </section>
+
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The problem</h2>
+      <div class="p-body"><div class="prose"><p>Sales, inventory, returns and inbound shipments sit in separate Seller Central reports. Checking them by hand for each marketplace took time every day and left little of it for decisions.</p><p><strong>I wanted one reliable view of the business that updates itself.</strong></p></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>My role</h2>
+      <div class="p-body"><div class="prose"><p>I built the solution end to end:</p><ul class="pts"><li>The Python job that pulls data from Amazon’s APIs</li><li>The storage and event-driven load into BigQuery</li><li>SQL models for clean reporting tables and restock planning</li><li>An AI layer that summarizes daily changes in ACOS, conversion and sell-through</li><li>The Looker Studio dashboards</li></ul></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="p-body"><figure class="shot"><a href="../images/projects/amazon-flow.jpg" target="_blank" rel="noopener" aria-label="Open image full size: Pipeline diagram from Seller Central through Cloud Run, Cloud Storage and BigQuery to Looker Studio"><img src="../images/projects/amazon-flow.jpg" alt="Pipeline diagram from Seller Central through Cloud Run, Cloud Storage and BigQuery to Looker Studio" loading="lazy" width="1501" height="657"></a><figcaption>End-to-end flow from Seller Central to Looker Studio.</figcaption></figure><ol class="steps"><li><b>Pull</b><span>Cloud Scheduler starts a Cloud Run job that requests sales, inventory, returns and inbound shipment reports.</span></li><li><b>Store</b><span>Raw files land in Cloud Storage in monthly partitions, so history is never overwritten.</span></li><li><b>Load</b><span>Each new file triggers a load into BigQuery. There is no schedule to manage and no button to press.</span></li><li><b>Transform</b><span>Dataform checks for new data every 3 minutes and rebuilds clean tables and the restock plan. The SQL lives in GitHub.</span></li><li><b>Report</b><span>Looker Studio reads the clean tables live, with separate US and Japan reports.</span></li></ol></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>What the dashboards answer</h2>
+      <div class="p-body"><div class="feats"><div><h3>Sales performance</h3><p>How are sessions, units, conversion, sales and refunds moving?</p></div><div><h3>FBA inventory</h3><p>How much stock is available, and what is aging into extra fees?</p></div><div><h3>Inventory restock</h3><p>Which SKUs need ordering now, and how many months of cover remain?</p></div><div><h3>Inbound shipments</h3><p>Which shipments are open, and which units have not been received?</p></div></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>A look inside</h2>
+      <div class="p-body"><div class="pair"><figure class="shot"><a href="../images/projects/amazon-cloud-run.jpg" target="_blank" rel="noopener" aria-label="Open image full size: Cloud Run job history showing successful runs"><img src="../images/projects/amazon-cloud-run.jpg" alt="Cloud Run job history showing successful runs" loading="lazy" width="1501" height="610"></a><figcaption>Daily Cloud Run executions.</figcaption></figure><figure class="shot"><a href="../images/projects/amazon-dataform.jpg" target="_blank" rel="noopener" aria-label="Open image full size: Dataform workflow execution log"><img src="../images/projects/amazon-dataform.jpg" alt="Dataform workflow execution log" loading="lazy" width="1501" height="610"></a><figcaption>Dataform runs finish in 7–11 seconds.</figcaption></figure></div><p class="note">Account details and business figures are blurred for confidentiality.</p></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Key skills</h2>
+      <div class="p-body"><p class="tags big"><span>Python</span><span>BigQuery</span><span>SQL</span><span>Cloud Run</span><span>Dataform</span><span>Looker Studio</span><span>Amazon SP-API</span><span>Terraform</span></p></div>
+    </div>
+  </section>
+
+  <nav class="p-next" aria-label="More projects">
+    <div class="wrap">
+      <a href="amazon-brand-management.html"><span>← Previous project</span>End-to-end Amazon brand management</a>
+      <a href="genai-review-analysis.html"><span>Next project →</span>GenAI analysis of 10K product reviews</a>
+    </div>
+  </nav>
+</main>
+<footer><div class="wrap"><span class="mono" aria-hidden="true">ML</span><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+</body>
+</html>

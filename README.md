@@ -25,6 +25,9 @@ portfolio-website/
 ├── index.html          # Page structure
 ├── style.css           # Styling (light + dark theme)
 ├── script.js           # Project cards, filters and illustrations
+├── projects/           # One detail page per project
+├── project.css         # Styling for the project pages
+├── images/projects/    # Visuals used on the project pages
 ├── images/web/         # Optimized images used by the site
 ├── files/              # Résumé PDF
 └── README.md           # This file

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Credit card customer segmentation | Melody Lin</title>
+    <meta name="description" content="K-Means clustering of 10,127 credit card customers into four groups, each with a clear retention or growth action.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="../index.html"><span class="mono" aria-hidden="true">ML</span>Melody's Portfolio</a>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-intro">
+        <a class="back" href="../index.html#projects">← All projects</a>
+        <h1>Credit card customer segmentation</h1>
+        <p class="p-meta">Python · Practice project</p>
+        <p class="p-lead">K-Means clustering of 10,127 credit card customers into four groups, each with a clear retention or growth action.</p>
+        <div class="btns"><a class="btn" href="https://github.com/melody-peng/bank-clients-clustering" target="_blank" rel="noopener">View code on GitHub</a></div>
+      </div>
+      <div class="p-visual ill" style="background:#EAF1FB"><svg viewBox="0 0 120 120" role="img" aria-label="Credit card with customer clusters"><rect width="120" height="120" fill="#EAF1FB"/><rect x="12" y="38" width="66" height="44" rx="6" fill="#3D6FB0"/><rect x="20" y="48" width="13" height="10" rx="2" fill="#E8C66A"/><rect x="20" y="68" width="38" height="4" rx="2" fill="#fff" opacity=".7"/><g fill="#E07A5F"><circle cx="90" cy="22" r="3.5"/><circle cx="98" cy="28" r="3.5"/><circle cx="88" cy="31" r="3.5"/><circle cx="97" cy="18" r="3.5"/></g><g fill="#2F8A7A"><circle cx="96" cy="62" r="3.5"/><circle cx="104" cy="68" r="3.5"/><circle cx="94" cy="72" r="3.5"/><circle cx="106" cy="58" r="3.5"/></g><g fill="#6A5AB8"><circle cx="70" cy="98" r="3.5"/><circle cx="80" cy="102" r="3.5"/><circle cx="74" cy="106" r="3.5"/><circle cx="84" cy="95" r="3.5"/></g></svg></div>
+    </div>
+  </section>
+
+  <section class="p-stats" aria-label="Key results">
+    <div class="wrap"><p><b>10,127</b><span>customers</span></p><p><b>4</b><span>segments</span></p><p><b>26%</b><span>attrition in at-risk group</span></p><p><b>4%</b><span>in high-value group</span></p></div>
+  </section>
+
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The question</h2>
+      <div class="p-body"><div class="prose"><p>Treating every cardholder the same wastes retention budget on people who were staying anyway.</p><p><strong>Which groups exist in the customer base, which are likely to leave, and what should the bank do for each?</strong></p><p class="note">Practice project using a public sample dataset.</p></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>My approach</h2>
+      <div class="p-body"><ol class="steps"><li><b>Check data quality</b><span>Tested for duplicates, missing values and unreasonable entries.</span></li><li><b>Select features</b><span>Chose 11 behavioral and financial features. Attrition was left out of the model so it could be compared fairly across clusters.</span></li><li><b>Cluster</b><span>Standardized the features and used the elbow method to settle on four clusters.</span></li></ol></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The four segments</h2>
+      <div class="p-body"><figure class="bars"><figcaption>Attrition rate by segment</figcaption><div class="bar hi"><span>At-risk, disengaged</span><i><u style="width:86.7%"></u></i><b>26%</b></div><div class="bar"><span>Mature, low activity</span><i><u style="width:53.3%"></u></i><b>16%</b></div><div class="bar"><span>High utilization</span><i><u style="width:30.0%"></u></i><b>9%</b></div><div class="bar"><span>High-value, active</span><i><u style="width:13.3%"></u></i><b>4%</b></div></figure><div class="feats"><div><h3>At-risk, disengaged</h3><p>3,611 customers. Good credit limits but only 5% utilization. The priority for retention.</p></div><div><h3>Mature, low activity</h3><p>2,236 customers, average age 56, with low spending. Candidates for reactivation.</p></div><div><h3>High utilization</h3><p>3,076 younger customers using 56% of a low limit. A credit-limit upsell opportunity.</p></div><div><h3>High-value, active</h3><p>1,204 customers spending about $12,100 each. Protect with loyalty rewards.</p></div></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Key skills</h2>
+      <div class="p-body"><p class="tags big"><span>Python</span><span>scikit-learn</span><span>K-Means</span><span>Feature selection</span><span>pandas</span><span>Customer segmentation</span><span>Retention strategy</span></p></div>
+    </div>
+  </section>
+
+  <nav class="p-next" aria-label="More projects">
+    <div class="wrap">
+      <a href="netflix-churn-analysis.html"><span>← Previous project</span>Netflix customer churn analysis</a>
+      <a href="rfm-customer-segmentation.html"><span>Next project →</span>RFM segmentation from CRM data</a>
+    </div>
+  </nav>
+</main>
+<footer><div class="wrap"><span class="mono" aria-hidden="true">ML</span><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+</body>
+</html>

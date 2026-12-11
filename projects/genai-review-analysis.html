@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>GenAI analysis of 10K product reviews | Melody Lin</title>
+    <meta name="description" content="A GenAI workflow that reads thousands of reviews of portable projectors in Japan and turns them into a finished report for product and marketing teams.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="../index.html"><span class="mono" aria-hidden="true">ML</span>Melody's Portfolio</a>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-intro">
+        <a class="back" href="../index.html#projects">← All projects</a>
+        <h1>GenAI analysis of 10K product reviews</h1>
+        <p class="p-meta">AI · Fifty-five</p>
+        <p class="p-lead">A GenAI workflow that reads thousands of reviews of portable projectors in Japan and turns them into a finished report for product and marketing teams.</p>
+        <div class="btns"><a class="btn" href="https://docs.google.com/presentation/d/12WkBpHeaMNO1Wdo7PHwedrKii9P0Arm_/edit" target="_blank" rel="noopener">View project slides</a></div>
+      </div>
+      <div class="p-visual"><img src="../images/web/social-listening-project.jpg" alt="Portable projector in a living room"></div>
+    </div>
+  </section>
+
+  <section class="p-stats" aria-label="Key results">
+    <div class="wrap"><p><b>10K+</b><span>reviews analyzed</span></p><p><b>−80%</b><span>review and reporting time</span></p><p><b>7</b><span>products</span></p><p><b>3</b><span>brands compared</span></p></div>
+  </section>
+
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The problem</h2>
+      <div class="p-body"><div class="prose"><p>The client wanted to know what consumers in Japan liked and disliked about portable projectors, including competitors’. The answers were spread across social posts, forums and Amazon reviews, mostly in Japanese and mixed with ads.</p><p><strong>The aim was to test whether GenAI could make the analysis faster and more insightful, and to run it as a long-term process rather than a one-off.</strong></p></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>My role</h2>
+      <div class="p-body"><div class="prose"><p>As a digital analytics consultant at Fifty-five, I built the automated pipeline:</p><ul class="pts"><li>Cleaning and mapping social and Amazon review data</li><li>Designing prompts for classification, summaries and recommendations</li><li>Running Gemini 2.5 Flash from Jupyter with results stored in BigQuery</li><li>Automating the final report with Apps Script</li></ul></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="p-body"><figure class="shot"><a href="../images/projects/reviews-flow.jpg" target="_blank" rel="noopener" aria-label="Open image full size: Flow from data import to Gemini analysis to automated Google Slides reporting"><img src="../images/projects/reviews-flow.jpg" alt="Flow from data import to Gemini analysis to automated Google Slides reporting" loading="lazy" width="1501" height="700"></a><figcaption>From raw reviews to an automated report.</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Key features</h2>
+      <div class="p-body"><div class="feats"><div><h3>Separates ads from real reviews</h3><p>Gemini labels each post, so paid promotion does not distort what customers actually say.</p></div><div><h3>Groups feedback by theme</h3><p>A topic and keyword table maps comments to themes such as image quality, usability and value for money.</p></div><div><h3>Checks claims against the spec</h3><p>Many complaints came from users unaware of existing features. Adding product specs helped the model spot these and suggest better documentation.</p></div><div><h3>Writes the report</h3><p>Apps Script fills a Google Slides template with the results stored in BigQuery.</p></div></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Sample output</h2>
+      <div class="p-body"><div class="pair"><figure class="shot"><a href="../images/projects/reviews-mentions.jpg" target="_blank" rel="noopener" aria-label="Open image full size: Table of ad posts and customer reviews by product"><img src="../images/projects/reviews-mentions.jpg" alt="Table of ad posts and customer reviews by product" loading="lazy" width="1501" height="1049"></a><figcaption>Ad posts and customer reviews by product.</figcaption></figure><figure class="shot"><a href="../images/projects/reviews-insights.jpg" target="_blank" rel="noopener" aria-label="Open image full size: Table of market insights and suggested actions"><img src="../images/projects/reviews-insights.jpg" alt="Table of market insights and suggested actions" loading="lazy" width="1501" height="799"></a><figcaption>Market insights with suggested actions.</figcaption></figure></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Result</h2>
+      <div class="p-body"><div class="prose"><p>The client spent far less time on review analysis and reporting. The solution was rolled out to more product lines and countries, and became a Google Partner case study.</p><h3>What I would improve</h3><ul class="pts"><li>Let the model propose new themes instead of placing unknown ones under “Other”</li><li>Move the final report to Looker Studio for easier upkeep</li><li>Track quarter over quarter whether recommendations led to improvement</li></ul></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Key skills</h2>
+      <div class="p-body"><p class="tags big"><span>BigQuery</span><span>Gemini</span><span>Python</span><span>Jupyter</span><span>Prompt design</span><span>Apps Script</span><span>Social listening</span><span>Competitor analysis</span></p></div>
+    </div>
+  </section>
+
+  <nav class="p-next" aria-label="More projects">
+    <div class="wrap">
+      <a href="amazon-analytics-pipeline.html"><span>← Previous project</span>Amazon analytics pipeline on Google Cloud</a>
+      <a href="ai-search-visibility.html"><span>Next project →</span>Brand visibility in AI search</a>
+    </div>
+  </nav>
+</main>
+<footer><div class="wrap"><span class="mono" aria-hidden="true">ML</span><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+</body>
+</html>

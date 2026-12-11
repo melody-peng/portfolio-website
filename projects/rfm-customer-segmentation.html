@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>RFM segmentation from CRM data | Melody Lin</title>
+    <meta name="description" content="Scoring 2,240 customers on recency, frequency and spend to decide who to reward, who to nurture and who to win back.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="../index.html"><span class="mono" aria-hidden="true">ML</span>Melody's Portfolio</a>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-intro">
+        <a class="back" href="../index.html#projects">← All projects</a>
+        <h1>RFM segmentation from CRM data</h1>
+        <p class="p-meta">Python · Practice project</p>
+        <p class="p-lead">Scoring 2,240 customers on recency, frequency and spend to decide who to reward, who to nurture and who to win back.</p>
+        <div class="btns"><a class="btn" href="https://github.com/melody-peng/CRM-data-RFM-analysis" target="_blank" rel="noopener">View code on GitHub</a></div>
+      </div>
+      <div class="p-visual ill" style="background:#EAF6EF"><svg viewBox="0 0 120 120" role="img" aria-label="Shopping bag with RFM score bars"><rect width="120" height="120" fill="#EAF6EF"/><path d="M30 46v-6a11 11 0 0 1 22 0v6" fill="none" stroke="#2F8A7A" stroke-width="3.5"/><rect x="20" y="46" width="42" height="48" rx="5" fill="#2F8A7A"/><g fill="#3E9C6E"><rect x="72" y="52" width="9" height="42" rx="2"/><rect x="86" y="66" width="9" height="28" rx="2" opacity=".7"/><rect x="100" y="40" width="9" height="54" rx="2" opacity=".85"/></g><g fill="#2F5E48" font-family="Inter,system-ui,sans-serif" font-size="9" font-weight="700" text-anchor="middle"><text x="76.5" y="106">R</text><text x="90.5" y="106">F</text><text x="104.5" y="106">M</text></g></svg></div>
+    </div>
+  </section>
+
+  <section class="p-stats" aria-label="Key results">
+    <div class="wrap"><p><b>2,240</b><span>customers</span></p><p><b>5</b><span>segments</span></p><p><b>534</b><span>high-value customers at risk</span></p></div>
+  </section>
+
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The question</h2>
+      <div class="p-body"><div class="prose"><p>A CRM list holds plenty of data but does not say who deserves attention first.</p><p><strong>How can purchase history become a short list of segments that a marketing team can act on?</strong></p><p class="note">Practice project using a public sample dataset.</p></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>My approach</h2>
+      <div class="p-body"><ol class="steps"><li><b>Prepare</b><span>Filled missing incomes with the median and combined purchases and spend across channels and categories.</span></li><li><b>Score</b><span>Rated every customer from 1 to 5 on recency, frequency and monetary value.</span></li><li><b>Segment</b><span>Applied priority rules to place each customer in one of five segments.</span></li><li><b>Enrich</b><span>Added income, age, family and campaign response to build a profile of each segment.</span></li></ol></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>What I found</h2>
+      <div class="p-body"><div class="pair"><figure class="bars"><figcaption>Customers by segment</figcaption><div class="bar"><span>Champions</span><i><u style="width:46.7%"></u></i><b>280</b></div><div class="bar"><span>Loyal</span><i><u style="width:86.2%"></u></i><b>517</b></div><div class="bar"><span>Promising</span><i><u style="width:61.0%"></u></i><b>366</b></div><div class="bar hi"><span>At Risk</span><i><u style="width:89.0%"></u></i><b>534</b></div><div class="bar"><span>Hibernating</span><i><u style="width:90.5%"></u></i><b>543</b></div></figure><figure class="bars"><figcaption>Average spend per customer</figcaption><div class="bar"><span>Champions</span><i><u style="width:87.7%"></u></i><b>$1,228</b></div><div class="bar"><span>Loyal</span><i><u style="width:56.8%"></u></i><b>$795</b></div><div class="bar"><span>Promising</span><i><u style="width:5.4%"></u></i><b>$75</b></div><div class="bar hi"><span>At Risk</span><i><u style="width:70.9%"></u></i><b>$992</b></div><div class="bar"><span>Hibernating</span><i><u style="width:5.9%"></u></i><b>$82</b></div></figure></div><div class="prose"><p><strong>At Risk is the priority.</strong> These customers spent about $992 on average, more than Loyal customers, but have not returned recently. They are 24% of the base, and their campaign response rate (9.9%) is second only to Champions.</p></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>What I recommended</h2>
+      <div class="p-body"><div class="feats"><div><h3>Champions</h3><p>VIP perks, early access and referrals.</p></div><div><h3>Loyal</h3><p>Premium upsells and points rewards.</p></div><div><h3>Promising</h3><p>A welcome series and a second-order incentive.</p></div><div><h3>At Risk</h3><p>A personalized, time-limited win-back offer.</p></div><div><h3>Hibernating</h3><p>One strong re-engagement offer.</p></div></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Key skills</h2>
+      <div class="p-body"><p class="tags big"><span>Python</span><span>pandas</span><span>RFM analysis</span><span>seaborn</span><span>Customer segmentation</span><span>CRM marketing</span></p></div>
+    </div>
+  </section>
+
+  <nav class="p-next" aria-label="More projects">
+    <div class="wrap">
+      <a href="credit-card-segmentation.html"><span>← Previous project</span>Credit card customer segmentation</a>
+      <a href="airline-route-profitability.html"><span>Next project →</span>Airline route profitability analysis</a>
+    </div>
+  </nav>
+</main>
+<footer><div class="wrap"><span class="mono" aria-hidden="true">ML</span><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+</body>
+</html>

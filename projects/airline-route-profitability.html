@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Airline route profitability analysis | Melody Lin</title>
+    <meta name="description" content="SQL data checks and a Tableau dashboard showing which of 30 routes from Dubai make money, which lose it, and why full planes are not always profitable.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="../index.html"><span class="mono" aria-hidden="true">ML</span>Melody's Portfolio</a>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-intro">
+        <a class="back" href="../index.html#projects">← All projects</a>
+        <h1>Airline route profitability analysis</h1>
+        <p class="p-meta">SQL &amp; BI · Practice project</p>
+        <p class="p-lead">SQL data checks and a Tableau dashboard showing which of 30 routes from Dubai make money, which lose it, and why full planes are not always profitable.</p>
+        <div class="btns"><a class="btn" href="https://public.tableau.com/app/profile/melody.lin5041/viz/Airlinerouteprofitabilityanalysis/Dashboard1" target="_blank" rel="noopener">Open Tableau dashboard</a><a class="btn ghost" href="https://github.com/melody-peng/Airline-profitability-analysis" target="_blank" rel="noopener">View SQL on GitHub</a></div>
+      </div>
+      <div class="p-visual"><img src="../images/projects/airline-dashboard.jpg" alt="Tableau dashboard of airline route profitability"></div>
+    </div>
+  </section>
+
+  <section class="p-stats" aria-label="Key results">
+    <div class="wrap"><p><b>7,974</b><span>flights</span></p><p><b>30</b><span>routes</span></p><p><b>28.5%</b><span>long-haul margin</span></p><p><b>−19.8%</b><span>short-haul margin</span></p></div>
+  </section>
+
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The question</h2>
+      <div class="p-body"><div class="prose"><p>Revenue and seat occupancy can both look healthy while a route loses money.</p><p><strong>Which routes actually drive profit, and what separates them from the rest?</strong></p><p class="note">Practice project using a public sample dataset.</p></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>My approach</h2>
+      <div class="p-body"><ol class="steps"><li><b>Validate</b><span>Wrote BigQuery checks for nulls, duplicate flights, impossible values and totals that do not add up.</span></li><li><b>Clean and model</b><span>Built a clean table with recalculated profit and new metrics such as revenue and cost per passenger.</span></li><li><b>Visualize</b><span>Created Tableau dashboards covering trends, route ranking, occupancy and cost structure.</span></li></ol></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The dashboard</h2>
+      <div class="p-body"><figure class="shot"><a href="../images/projects/airline-dashboard.jpg" target="_blank" rel="noopener" aria-label="Open image full size: Tableau dashboard with monthly trend, route ranking, occupancy and cost breakdown"><img src="../images/projects/airline-dashboard.jpg" alt="Tableau dashboard with monthly trend, route ranking, occupancy and cost breakdown" loading="lazy" width="1592" height="892"></a><figcaption>Click to view full size, or open the interactive version on Tableau Public.</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>What I found</h2>
+      <div class="p-body"><div class="pair"><figure class="bars"><figcaption>Total profit by route (top 5)</figcaption><div class="bar hi"><span>DXB–FRA</span><i><u style="width:86.5%"></u></i><b>$99.5M</b></div><div class="bar hi"><span>DXB–SIN</span><i><u style="width:79.1%"></u></i><b>$91.0M</b></div><div class="bar hi"><span>DXB–CDG</span><i><u style="width:78.4%"></u></i><b>$90.2M</b></div><div class="bar hi"><span>DXB–HKG</span><i><u style="width:77.8%"></u></i><b>$89.5M</b></div><div class="bar"><span>DXB–JFK</span><i><u style="width:35.8%"></u></i><b>$41.2M</b></div></figure><figure class="bars"><figcaption>Total profit by month</figcaption><div class="bar"><span>January</span><i><u style="width:78.7%"></u></i><b>$70.8M</b></div><div class="bar"><span>April</span><i><u style="width:63.6%"></u></i><b>$57.2M</b></div><div class="bar hi"><span>July</span><i><u style="width:16.8%"></u></i><b>$15.1M</b></div><div class="bar"><span>October</span><i><u style="width:56.9%"></u></i><b>$51.2M</b></div><div class="bar"><span>December</span><i><u style="width:84.9%"></u></i><b>$76.4M</b></div></figure></div><div class="feats"><div><h3>Four routes carry the network</h3><p>Frankfurt, Singapore, Paris and Hong Kong generate about 64% of total profit.</p></div><div><h3>Full planes can still lose money</h3><p>London flights averaged 85% occupancy at a −8% margin. Cost structure matters more than load.</p></div><div><h3>Summer is the weak season</h3><p>Revenue dips from June to August and profit falls with it.</p></div><div><h3>Short-haul costs weigh more</h3><p>Airport, catering and handling fees take up a larger share of cost on short routes.</p></div></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Key skills</h2>
+      <div class="p-body"><p class="tags big"><span>SQL</span><span>BigQuery</span><span>Tableau</span><span>Data quality checks</span><span>Profitability analysis</span><span>Dashboard design</span></p></div>
+    </div>
+  </section>
+
+  <nav class="p-next" aria-label="More projects">
+    <div class="wrap">
+      <a href="rfm-customer-segmentation.html"><span>← Previous project</span>RFM segmentation from CRM data</a>
+      <a href="crypto-climate-report.html"><span>Next project →</span>Crypto-assets and Climate Change</a>
+    </div>
+  </nav>
+</main>
+<footer><div class="wrap"><span class="mono" aria-hidden="true">ML</span><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Netflix customer churn analysis | Melody Lin</title>
+    <meta name="description" content="An exploratory analysis of 4,990 streaming subscribers to find out who cancels, and which early signals a retention team could act on.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="../index.html"><span class="mono" aria-hidden="true">ML</span>Melody's Portfolio</a>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-intro">
+        <a class="back" href="../index.html#projects">← All projects</a>
+        <h1>Netflix customer churn analysis</h1>
+        <p class="p-meta">Python · Practice project</p>
+        <p class="p-lead">An exploratory analysis of 4,990 streaming subscribers to find out who cancels, and which early signals a retention team could act on.</p>
+        <div class="btns"><a class="btn" href="https://github.com/melody-peng/netflix-churn-rate-analysis" target="_blank" rel="noopener">View code on GitHub</a></div>
+      </div>
+      <div class="p-visual ill" style="background:#141414"><svg viewBox="0 0 120 120" role="img" aria-label="Streaming screen with churn trend"><rect width="120" height="120" fill="#141414"/><rect x="18" y="32" width="84" height="52" rx="5" fill="#232323" stroke="#3a3a3a" stroke-width="2"/><path d="M53 47v22l18-11z" fill="#E50914"/><path d="M48 96h24M60 84v12" stroke="#3a3a3a" stroke-width="3" stroke-linecap="round"/><polyline points="70,12 80,18 88,15 100,24" fill="none" stroke="#E50914" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M95 25l6 0-1-6" fill="none" stroke="#E50914" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    </div>
+  </section>
+
+  <section class="p-stats" aria-label="Key results">
+    <div class="wrap"><p><b>4,990</b><span>subscribers</span></p><p><b>50.4%</b><span>churned</span></p><p><b>75%</b><span>churn after 30+ days inactive</span></p><p><b>84%</b><span>churn under 5 watch hours</span></p></div>
+  </section>
+
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>The question</h2>
+      <div class="p-body"><div class="prose"><p>Half of the subscribers in this dataset cancelled. Is that driven by price, by who the customers are, or by how they use the service?</p><p><strong>Knowing which one matters tells a retention team where to spend.</strong></p><p class="note">Practice project using a public sample dataset.</p></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>My approach</h2>
+      <div class="p-body"><ol class="steps"><li><b>Clean</b><span>Removed duplicates and impossible values, such as 98 hours of viewing per day.</span></li><li><b>Explore</b><span>Compared churn across demographics, plans, devices, regions and payment methods.</span></li><li><b>Segment</b><span>Grouped customers by watch time and login recency, then combined both into an engagement score.</span></li></ol></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>What I found</h2>
+      <div class="p-body"><div class="pair"><figure class="bars"><figcaption>Churn rate by behavior</figcaption><div class="bar hi"><span>Under 5 watch hours</span><i><u style="width:84.0%"></u></i><b>84%</b></div><div class="bar hi"><span>30+ days inactive</span><i><u style="width:75.1%"></u></i><b>75%</b></div><div class="bar"><span>All subscribers</span><i><u style="width:50.4%"></u></i><b>50%</b></div></figure><figure class="bars"><figcaption>Churn rate by plan</figcaption><div class="bar"><span>Basic</span><i><u style="width:62.0%"></u></i><b>62%</b></div><div class="bar"><span>Standard</span><i><u style="width:45.5%"></u></i><b>46%</b></div><div class="bar"><span>Premium</span><i><u style="width:43.8%"></u></i><b>44%</b></div></figure></div><div class="feats"><div><h3>Engagement is the strongest signal</h3><p>Low watch time and long gaps since the last login relate to churn more closely than any other factor.</p></div><div><h3>Demographics matter little</h3><p>Churn is nearly flat across age, gender, region and device.</p></div><div><h3>Plan type plays a part</h3><p>Basic subscribers churn most and Premium least.</p></div></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>What I would do next</h2>
+      <div class="p-body"><div class="prose"><ul class="pts"><li>Trigger re-engagement campaigns before a customer reaches 30 days inactive</li><li>Use personalized recommendations to lift watch time among light viewers</li><li>Test Basic-to-Standard upgrade offers</li><li>Build a churn prediction model and A/B test the interventions</li></ul></div></div>
+    </div>
+  </section>
+  <section class="p-sec">
+    <div class="wrap">
+      <h2>Key skills</h2>
+      <div class="p-body"><p class="tags big"><span>Python</span><span>pandas</span><span>seaborn</span><span>Exploratory analysis</span><span>Data cleaning</span><span>Segmentation</span><span>Retention strategy</span></p></div>
+    </div>
+  </section>
+
+  <nav class="p-next" aria-label="More projects">
+    <div class="wrap">
+      <a href="ai-search-visibility.html"><span>← Previous project</span>Brand visibility in AI search</a>
+      <a href="credit-card-segmentation.html"><span>Next project →</span>Credit card customer segmentation</a>
+    </div>
+  </nav>
+</main>
+<footer><div class="wrap"><span class="mono" aria-hidden="true">ML</span><span>© 2026 Melody Lin</span><span><a href="https://www.linkedin.com/in/peng-yu-lin/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/melody-peng" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+</body>
+</html>
